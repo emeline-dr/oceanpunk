@@ -42,7 +42,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -192,7 +192,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "87c7271435c2c4a6",
+  "active": "1f1e7b1903158bc3",
   "lastOpenFiles": [
     "Bienvenue.md"
   ]
