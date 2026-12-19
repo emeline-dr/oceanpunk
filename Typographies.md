@@ -1,0 +1,19 @@
+> [!lore] Archives historiques
+> Informations historiques...
+
+> [!location] Installations
+> Informations sur le lieu...
+
+> [!faction] Organisations
+> Informations sur le groupe...
+
+> [!technology] Technologie
+> Informations techniques...
+
+> [!classified] Confidentiel
+> Informations restreintes...
+
+> [!log] Journal de bord
+> Rapport d'expédition...
+
+

@@ -1,0 +1,513 @@
+/* =====================================================
+   ABYSSAL INDUSTRIES
+   Oceanpunk / Abyssal Industrial
+   Obsidian CSS Snippet
+   ===================================================== */
+
+
+/* -----------------------------------------------------
+   01. COLOR SYSTEM
+   ----------------------------------------------------- */
+
+.theme-dark {
+
+    /* BACKGROUNDS */
+    --background-primary: #151B1E;
+    --background-primary-alt: #182124;
+    --background-secondary: #1C272B;
+    --background-secondary-alt: #222F33;
+
+    /* BORDERS */
+    --background-modifier-border: #394747;
+    --background-modifier-border-hover: #668D83;
+    --background-modifier-form-field: #202C30;
+    --background-modifier-hover: #2A393C;
+    --background-modifier-active-hover: #35474A;
+
+    /* TEXT */
+    --text-normal: #D6D0C2;
+    --text-muted: #9CA8A2;
+    --text-faint: #71817D;
+
+    /* COPPER */
+    --color-accent: #B47A50;
+    --color-accent-1: #B47A50;
+    --color-accent-2: #D09A6B;
+
+    /* INTERACTIONS */
+    --interactive-accent: #B47A50;
+    --interactive-accent-hover: #D09A6B;
+    --text-accent: #C58B60;
+    --text-accent-hover: #E0AA7B;
+
+    /* LINKS */
+    --link-color: #C58B60;
+    --link-color-hover: #E0AA7B;
+    --link-external-color: #65C9C4;
+    --link-external-color-hover: #8BE0D8;
+
+    /* HEADINGS */
+    --h1-color: #D09A6B;
+    --h2-color: #C58B60;
+    --h3-color: #B9A38A;
+    --h4-color: #8FAFA5;
+    --h5-color: #80B7B0;
+    --h6-color: #9CA8A2;
+
+    /* CODE */
+    --code-normal: #A8C9BE;
+    --code-background: #202C30;
+
+    /* HIGHLIGHT */
+    --text-highlight-bg: rgba(180, 122, 80, 0.30);
+
+    /* CHECKBOX */
+    --checkbox-color: #B47A50;
+    --checkbox-color-hover: #D09A6B;
+    --checkbox-border-color: #668D83;
+    --checkbox-marker-color: #151B1E;
+
+    /* SCROLLBAR */
+    --scrollbar-thumb-bg: #526461;
+    --scrollbar-active-thumb-bg: #B47A50;
+
+    /* CALLOUT DEFAULT */
+    --callout-default: 180, 122, 80;
+}
+
+
+/* -----------------------------------------------------
+   02. WORKSPACE
+   ----------------------------------------------------- */
+
+.workspace {
+    background: #151B1E;
+}
+
+.workspace-ribbon,
+.workspace-tab-header-container {
+    background: #182124;
+    border-color: #394747;
+}
+
+.workspace-leaf,
+.workspace-leaf-content {
+    background: #151B1E;
+}
+
+.workspace-split.mod-left-split,
+.workspace-split.mod-right-split {
+    background: #182124;
+}
+
+.workspace-tab-header.is-active {
+    background: #222F33;
+    border-top: 2px solid #B47A50;
+}
+
+
+/* -----------------------------------------------------
+   03. NAVIGATION
+   ----------------------------------------------------- */
+
+.nav-folder-title {
+    color: #B9A38A;
+}
+
+.nav-folder-title:hover,
+.nav-file-title:hover {
+    background: #263639;
+    color: #D09A6B;
+}
+
+.nav-file-title.is-active {
+    background: #29373A;
+    color: #D09A6B;
+    border-left: 2px solid #B47A50;
+}
+
+.nav-folder-title.is-being-renamed,
+.nav-file-title.is-being-renamed {
+    color: #65C9C4;
+}
+
+
+/* -----------------------------------------------------
+   04. HEADINGS
+   ----------------------------------------------------- */
+
+.markdown-rendered h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+    color: #D09A6B;
+    border-bottom: 1px solid #8B6349;
+    padding-bottom: 10px;
+    letter-spacing: 0.04em;
+}
+
+.markdown-rendered h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+    color: #C58B60;
+    border-bottom: 1px solid #394747;
+    padding-bottom: 6px;
+}
+
+.markdown-rendered h3 {
+    color: #B9A38A;
+}
+
+.markdown-rendered h4 {
+    color: #8FAFA5;
+}
+
+.markdown-rendered h5 {
+    color: #80B7B0;
+}
+
+.markdown-rendered h6 {
+    color: #9CA8A2;
+}
+
+
+/* -----------------------------------------------------
+   05. LINKS
+   ----------------------------------------------------- */
+
+.markdown-rendered a {
+    text-decoration-color: #8B6349;
+    text-underline-offset: 3px;
+}
+
+.markdown-rendered a:hover {
+    color: #E0AA7B;
+    text-decoration-color: #E0AA7B;
+}
+
+.internal-link {
+    color: #C58B60;
+}
+
+.internal-link.is-unresolved {
+    color: #82938C;
+    opacity: 0.8;
+}
+
+.external-link {
+    color: #65C9C4;
+}
+
+
+/* -----------------------------------------------------
+   06. TAGS
+   ----------------------------------------------------- */
+
+.tag {
+    background: #293B3A;
+    color: #8FBEB1;
+    border: 1px solid #526F65;
+    border-radius: 3px;
+    padding: 2px 7px;
+    font-size: 0.85em;
+}
+
+.tag:hover {
+    background: #354D47;
+    color: #B6DDD0;
+}
+
+
+/* -----------------------------------------------------
+   07. CALLOUTS
+   ----------------------------------------------------- */
+
+.callout {
+    border-radius: 4px;
+    border: 1px solid rgba(180, 122, 80, 0.35);
+    background: #1C272B;
+    padding: 12px 15px;
+}
+
+.callout-title {
+    color: #D09A6B;
+    letter-spacing: 0.04em;
+}
+
+.callout-content {
+    color: #D6D0C2;
+}
+
+.callout-icon {
+    color: #B47A50;
+}
+
+/* INFORMATION */
+
+.callout[data-callout="info"] {
+    --callout-color: 101, 201, 196;
+}
+
+/* WARNING */
+
+.callout[data-callout="warning"] {
+    --callout-color: 200, 145, 75;
+}
+
+/* DANGER */
+
+.callout[data-callout="danger"] {
+    --callout-color: 190, 85, 72;
+}
+
+/* SUCCESS */
+
+.callout[data-callout="success"] {
+    --callout-color: 102, 150, 117;
+}
+
+/* LORE */
+
+.callout[data-callout="lore"] {
+    --callout-color: 180, 122, 80;
+    background: #252724;
+}
+
+/* LOCATION */
+
+.callout[data-callout="location"] {
+    --callout-color: 101, 201, 196;
+    background: #192A2D;
+}
+
+/* FACTION */
+
+.callout[data-callout="faction"] {
+    --callout-color: 143, 175, 165;
+    background: #202D2C;
+}
+
+/* TECHNOLOGY */
+
+.callout[data-callout="technology"] {
+    --callout-color: 180, 122, 80;
+    background: #292622;
+}
+
+/* CLASSIFIED */
+
+.callout[data-callout="classified"] {
+    --callout-color: 190, 85, 72;
+    background: #2A2021;
+}
+
+/* LOGBOOK */
+
+.callout[data-callout="log"] {
+    --callout-color: 101, 201, 196;
+    background: #19272B;
+    border-left: 3px solid #65C9C4;
+}
+
+
+/* -----------------------------------------------------
+   08. TABLES
+   ----------------------------------------------------- */
+
+.markdown-rendered table {
+    border-collapse: collapse;
+    border: 1px solid #394747;
+    width: 100%;
+}
+
+.markdown-rendered th {
+    background: #29373A;
+    color: #D09A6B;
+    border: 1px solid #526461;
+    font-weight: 600;
+}
+
+.markdown-rendered td {
+    border: 1px solid #394747;
+    color: #D6D0C2;
+}
+
+.markdown-rendered tr:nth-child(even) {
+    background: rgba(41, 55, 58, 0.35);
+}
+
+
+/* -----------------------------------------------------
+   09. CODE BLOCKS
+   ----------------------------------------------------- */
+
+.markdown-rendered pre {
+    background: #11191C;
+    border: 1px solid #394747;
+    border-left: 3px solid #B47A50;
+    border-radius: 4px;
+}
+
+.markdown-rendered code {
+    background: #202C30;
+    color: #A8C9BE;
+    border-radius: 3px;
+}
+
+.markdown-rendered pre code {
+    background: transparent;
+}
+
+
+/* -----------------------------------------------------
+   10. BLOCKQUOTES
+   ----------------------------------------------------- */
+
+.markdown-rendered blockquote {
+    border-left: 3px solid #B47A50;
+    background: #20292B;
+    color: #B9C3B9;
+    padding: 12px 16px;
+    border-radius: 0 4px 4px 0;
+}
+
+
+/* -----------------------------------------------------
+   11. HORIZONTAL RULES
+   ----------------------------------------------------- */
+
+.markdown-rendered hr {
+    border: none;
+    border-top: 1px solid #8B6349;
+    margin: 2em 0;
+}
+
+
+/* -----------------------------------------------------
+   12. LISTS
+   ----------------------------------------------------- */
+
+.markdown-rendered li::marker {
+    color: #B47A50;
+}
+
+.markdown-rendered ul>li::marker {
+    color: #8FAFA5;
+}
+
+
+/* -----------------------------------------------------
+   13. CHECKBOXES
+   ----------------------------------------------------- */
+
+input[type="checkbox"] {
+    accent-color: #B47A50;
+}
+
+.markdown-rendered input[type="checkbox"]:checked {
+    accent-color: #B47A50;
+}
+
+
+/* -----------------------------------------------------
+   14. HIGHLIGHT
+   ----------------------------------------------------- */
+
+.markdown-rendered mark {
+    background: rgba(180, 122, 80, 0.30);
+    color: #E8C4A0;
+    padding: 1px 3px;
+    border-radius: 2px;
+}
+
+
+/* -----------------------------------------------------
+   15. PROPERTIES
+   ----------------------------------------------------- */
+
+.metadata-container {
+    background: #182124;
+    border: 1px solid #394747;
+    border-radius: 4px;
+}
+
+.metadata-property-key {
+    color: #8FAFA5;
+}
+
+.metadata-property-value {
+    color: #D6D0C2;
+}
+
+.metadata-property {
+    border-bottom-color: #394747;
+}
+
+
+/* -----------------------------------------------------
+   16. SEARCH
+   ----------------------------------------------------- */
+
+.search-result-file-title {
+    color: #D09A6B;
+}
+
+.search-result-file-matched-text {
+    background: rgba(180, 122, 80, 0.25);
+}
+
+
+/* -----------------------------------------------------
+   17. SCROLLBARS
+   ----------------------------------------------------- */
+
+::-webkit-scrollbar-thumb {
+    background: #526461;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #B47A50;
+}
+
+
+/* -----------------------------------------------------
+   18. TEXT SELECTION
+   ----------------------------------------------------- */
+
+::selection {
+    background: rgba(101, 201, 196, 0.30);
+    color: #E8E4D9;
+}
+
+
+
+/* ==========================================
+   ABYSSAL INDUSTRIES — CALLOUT ICONS
+   ========================================== */
+
+.callout[data-callout="lore"] {
+    --callout-icon: book-open;
+}
+
+.callout[data-callout="location"] {
+    --callout-icon: map-pin;
+}
+
+.callout[data-callout="faction"] {
+    --callout-icon: shield;
+}
+
+.callout[data-callout="technology"] {
+    --callout-icon: settings;
+}
+
+.callout[data-callout="classified"] {
+    --callout-icon: lock;
+}
+
+.callout[data-callout="log"] {
+    --callout-icon: notebook-pen;
+}
+
+
+/* -----------------------------------------------------
+   END — ABYSSAL INDUSTRIES
+   ----------------------------------------------------- */
