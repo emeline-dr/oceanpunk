@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,6 +204,7 @@
   },
   "active": "1f1e7b1903158bc3",
   "lastOpenFiles": [
+    "Typographies.md",
     "07 - Équipements",
     "05 - Sociétés",
     "06 - Technologies",
@@ -215,8 +215,6 @@
     "03 - Système/Création de personnage",
     "03 - Système/Fondamentaux",
     "03 - Système",
-    "02 - Lore/Langues et écritures",
-    "Bienvenue.md",
-    "Typographies.md"
+    "Bienvenue.md"
   ]
 }
